@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mboni Bhila Projects (Pty) Ltd — Driven by Purpose. Defined by Excellence.</title>
+    <meta name="description" content="Mboni Bhila Projects (Pty) Ltd — Renovations & Maintenance, Woodworks & Carpentry, Shuttles & Rentals, Painting & Decor.">
+
+    <!-- Bootstrap 5 CSS & Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+          crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Fonts: Montserrat + Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link href="assets/css/styles.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark mb-nav sticky-top py-2">
+        <div class="container-lg px-3">
+            <a class="navbar-brand d-flex align-items-center gap-2 me-2" href="#">
+                <img class="mb-logo" src="logo.png" alt="Mboni Bhila Projects logo">
+                <span class="brand-font fw-bold gold-text brand-title-nav">MBONI BHILA</span>
+            </a>
+
+            <button class="navbar-toggler border-secondary px-2 py-1" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2 mt-2 mt-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="#services" onclick="closeMobileMenu()">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#work" onclick="closeMobileMenu()">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about" onclick="closeMobileMenu()">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#quote" onclick="closeMobileMenu()">Contact</a></li>
+                    <li class="nav-item mt-2 mt-lg-0 ms-lg-2 d-grid d-lg-block">
+                        <a class="btn btn-gold btn-sm px-3 py-2" style="min-height: 38px;" href="#quote" onclick="closeMobileMenu()">Request Quote</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="py-4 py-lg-5 border-bottom" style="border-color: var(--mb-gold-border) !important;">
+        <div class="container-lg px-3 py-lg-3">
+            <div class="row g-4 g-lg-5 align-items-center">
+                <div class="col-12 col-lg-7">
+                    <div class="gold-kicker mb-2">Mboni Bhila Projects (Pty) Ltd</div>
+                    <h1 class="hero-heading fw-bold text-uppercase mb-3">
+                        Driven by Purpose. <span class="gold-text d-block">Defined by Excellence.</span>
+                    </h1>
+                    <p class="mb-4" style="color: var(--mb-muted); font-size: 0.96rem; line-height: 1.65; max-width: 560px;">
+                        <em class="text-white">"Some see dirt, we see art."</em> Quality home renovations, custom carpentry, interior décor, and reliable shuttle &amp; rental services.
+                    </p>
+
+                    <div class="d-grid gap-2 d-sm-flex flex-sm-wrap">
+                        <a href="#quote" class="btn btn-gold">
+                            <i class="bi bi-file-earmark-text me-2"></i>Get a Free Quote
+                        </a>
+                        <a href="https://wa.me/27764459919" target="_blank" rel="noopener" class="btn btn-outline-gold">
+                            <i class="bi bi-whatsapp me-2"></i>076 445 9919
+                        </a>
+                        <a href="tel:+27670535990" class="btn btn-outline-gold d-none d-sm-inline-flex">
+                            <i class="bi bi-telephone me-2"></i>067 053 5990
+                        </a>
+                    </div>
+
+                    <!-- Compact Trust Line on Mobile/Tablet -->
+                    <div class="d-flex d-lg-none flex-wrap gap-3 mt-3 pt-3 border-top small" style="border-color: var(--mb-gold-border) !important; color: var(--mb-muted);">
+                        <span><i class="bi bi-check2-circle text-warning me-1"></i>Registered (Pty) Ltd</span>
+                        <span><i class="bi bi-shield-check text-warning me-1"></i>Quality Workmanship</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Brand Crest Card -->
+                <div class="col-lg-5 text-center d-none d-lg-block">
+                    <div class="mb-card p-5 d-inline-block w-100" style="max-width: 390px;">
+                        <div class="mboni-crest mx-auto mb-3" aria-hidden="true">
+                            <div class="crest-block crest-navy">M</div>
+                            <div class="crest-block crest-gold">B</div>
+                            <div class="crest-block crest-navy">O</div>
+                            <div class="crest-block crest-gold">N</div>
+                            <div class="crest-block crest-navy">I</div>
+                            <div class="crest-block crest-gold"><i class="bi bi-stars fs-5"></i></div>
+                        </div>
+                        <div class="brand-font fw-bold fs-5 gold-text mb-1">BHILA PROJECTS (PTY) LTD</div>
+                        <div class="small mb-3" style="color: var(--mb-muted);">
+                            Renovations &bull; Carpentry &bull; Shuttles &bull; Décor
+                        </div>
+                        <div class="border-top pt-3 small d-flex justify-content-around" style="border-color: var(--mb-gold-border) !important;">
+                            <span><i class="bi bi-check2-circle text-warning me-1"></i>Registered (Pty) Ltd</span>
+                            <span><i class="bi bi-shield-check text-warning me-1"></i>Quality Guaranteed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Services Section -->
+        <section id="services" class="py-4 py-md-5">
+            <div class="container-lg px-3">
+                <div class="mb-4">
+                    <div class="gold-kicker mb-1">Services We Offer</div>
+                    <h2 class="h4 fw-bold text-uppercase mb-2">Craftsmanship &amp; Transport</h2>
+                    <div class="gold-divider"></div>
+                </div>
+
+                <div class="row g-3 g-md-4">
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="mb-card p-3 p-md-4 h-100 d-flex flex-column"
+                             role="link"
+                             tabindex="0"
+                             aria-label="View Renovations & Maintenance projects"
+                             onclick="window.location.href='reno.html'"
+                             onkeydown="if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); window.location.href='reno.html'; }">
+                            <div class="d-flex align-items-center gap-3 d-sm-block mb-2 mb-sm-3">
+                                <div class="service-icon-wrap mb-sm-3"><i class="bi bi-tools"></i></div>
+                                <h3 class="h6 fw-bold mb-0">Renovations &amp; Maintenance</h3>
+                            </div>
+                            <p class="small flex-grow-1 mb-3" style="color: var(--mb-muted); line-height: 1.6;">
+                                Home &amp; commercial renovations, tiling, plumbing repairs, ceilings, waterproofing, and upkeep.
+                            </p>
+                            <button type="button" class="btn btn-outline-gold btn-sm w-100"
+                                    onclick="event.stopPropagation(); selectServiceAndScroll('Renovations & Maintenance')">
+                                Request Quote &rarr;
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="mb-card p-3 p-md-4 h-100 d-flex flex-column">
+                            <div class="d-flex align-items-center gap-3 d-sm-block mb-2 mb-sm-3">
+                                <div class="service-icon-wrap mb-sm-3"><i class="bi bi-hammer"></i></div>
+                                <h3 class="h6 fw-bold mb-0">Woodworks &amp; Carpentry</h3>
+                            </div>
+                            <p class="small flex-grow-1 mb-3" style="color: var(--mb-muted); line-height: 1.6;">
+                                Custom built-in cupboards, kitchen cabinetry, doors, shelving, wooden decks, and woodwork.
+                            </p>
+                            <button type="button" class="btn btn-outline-gold btn-sm w-100" onclick="selectServiceAndScroll('Woodworks & Carpentry')">
+                                Request Quote &rarr;
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="mb-card p-3 p-md-4 h-100 d-flex flex-column">
+                            <div class="d-flex align-items-center gap-3 d-sm-block mb-2 mb-sm-3">
+                                <div class="service-icon-wrap mb-sm-3"><i class="bi bi-bus-front"></i></div>
+                                <h3 class="h6 fw-bold mb-0">Shuttles &amp; Rentals</h3>
+                            </div>
+                            <p class="small flex-grow-1 mb-3" style="color: var(--mb-muted); line-height: 1.6;">
+                                Punctual private shuttles, airport &amp; corporate transfers, event transport, and vehicle rentals.
+                            </p>
+                            <button type="button" class="btn btn-outline-gold btn-sm w-100" onclick="selectServiceAndScroll('Shuttles & Rentals')">
+                                Book Shuttle &rarr;
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="mb-card p-3 p-md-4 h-100 d-flex flex-column">
+                            <div class="d-flex align-items-center gap-3 d-sm-block mb-2 mb-sm-3">
+                                <div class="service-icon-wrap mb-sm-3"><i class="bi bi-paint-bucket"></i></div>
+                                <h3 class="h6 fw-bold mb-0">Painting &amp; Décor</h3>
+                            </div>
+                            <p class="small flex-grow-1 mb-3" style="color: var(--mb-muted); line-height: 1.6;">
+                                Crisp interior &amp; exterior painting, feature walls, roof coatings, and tasteful décor finishes.
+                            </p>
+                            <button type="button" class="btn btn-outline-gold btn-sm w-100" onclick="selectServiceAndScroll('Painting & Decor')">
+                                Request Quote &rarr;
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="work" class="py-4 py-md-5 border-top" style="border-color: var(--mb-gold-border) !important;">
+            <div class="container-lg px-3">
+                <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-3">
+                    <div>
+                        <div class="gold-kicker mb-1">Our Craft</div>
+                        <h2 class="h4 fw-bold text-uppercase mb-2">Projects &amp; Fleet</h2>
+                        <div class="gold-divider"></div>
+                    </div>
+                </div>
+
+                <div class="row g-2 g-md-3">
+                    <div class="col-12 col-lg-4">
+                        <div class="gallery-slot" data-gallery="carpentry" data-category="Woodworks &amp; Carpentry">
+                            <div class="gallery-caption">Carpentry</div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-4">
+                        <div class="gallery-slot" data-gallery="shuttle" data-category="Shuttles &amp; Rentals">
+                            <div class="gallery-caption">Shuttles</div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-4">
+                        <div class="gallery-slot" data-gallery="decor" data-category="Painting &amp; Décor">
+                            <div class="gallery-caption">Painting &amp; Décor</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="py-4 py-md-5 border-top" style="border-color: var(--mb-gold-border) !important;">
+            <div class="container-lg px-3">
+                <div class="mb-card p-3 p-md-5">
+                    <div class="row g-4 align-items-center">
+                        <div class="col-lg-6">
+                            <div class="gold-kicker mb-1">Why Mboni Bhila Projects</div>
+                            <h2 class="h4 fw-bold text-uppercase mb-2">Trust, Craftsmanship &amp; Punctuality</h2>
+                            <p class="small mb-0" style="color: var(--mb-muted); line-height: 1.7;">
+                                From transforming homes through renovations, carpentry, and décor to safe, on-time shuttle transfers—Mboni Bhila Projects (Pty) Ltd delivers every job with pride and clear communication.
+                            </p>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="row g-2 g-md-3 small">
+                                <div class="col-6">
+                                    <div class="p-3 rounded-3 border h-100" style="border-color: var(--mb-gold-border) !important; background: #0e1015;">
+                                        <i class="bi bi-award text-warning fs-5 d-block mb-1"></i>
+                                        <div class="fw-bold">Clean Finishes</div>
+                                        <div style="color: var(--mb-muted); font-size: 0.78rem;">Lasting workmanship.</div>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="p-3 rounded-3 border h-100" style="border-color: var(--mb-gold-border) !important; background: #0e1015;">
+                                        <i class="bi bi-clock-history text-warning fs-5 d-block mb-1"></i>
+                                        <div class="fw-bold">On-Time</div>
+                                        <div style="color: var(--mb-muted); font-size: 0.78rem;">Reliable scheduling.</div>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="p-3 rounded-3 border h-100" style="border-color: var(--mb-gold-border) !important; background: #0e1015;">
+                                        <i class="bi bi-cash-coin text-warning fs-5 d-block mb-1"></i>
+                                        <div class="fw-bold">Clear Quotes</div>
+                                        <div style="color: var(--mb-muted); font-size: 0.78rem;">Upfront pricing.</div>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="p-3 rounded-3 border h-100" style="border-color: var(--mb-gold-border) !important; background: #0e1015;">
+                                        <i class="bi bi-chat-dots text-warning fs-5 d-block mb-1"></i>
+                                        <div class="fw-bold">Fast Reply</div>
+                                        <div style="color: var(--mb-muted); font-size: 0.78rem;">WhatsApp &amp; calls.</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quote / Order / Inquiry Form -->
+        <section id="quote" class="py-4 py-md-5 border-top" style="border-color: var(--mb-gold-border) !important;">
+            <div class="container-lg px-3">
+                <div class="row g-4">
+                    <!-- Form FIRST on mobile so users don't scroll past contact cards -->
+                    <div class="col-12 col-lg-7 order-lg-2">
+                        <div class="mb-card p-3 p-sm-4 p-md-5">
+                            <h2 class="h5 fw-bold text-uppercase mb-1">Order / Quote Form</h2>
+                            <p class="small mb-3" style="color: var(--mb-muted);">Send your request to our email and WhatsApp.</p>
+
+                            <div id="formAlert" class="alert d-none small mb-3" role="alert"></div>
+
+                            <form id="quoteForm">
+                                <div class="row g-3 mb-3">
+                                    <div class="col-12 col-sm-6">
+                                        <label for="custName" class="form-label small fw-semibold">Full Name *</label>
+                                        <input type="text" class="form-control mb-input" id="custName" name="name" placeholder="Your name" required>
+                                    </div>
+                                    <div class="col-12 col-sm-6">
+                                        <label for="custPhone" class="form-label small fw-semibold">Phone / WhatsApp *</label>
+                                        <input type="tel" class="form-control mb-input" id="custPhone" name="phone" placeholder="e.g. 076 123 4567" required>
+                                    </div>
+                                </div>
+
+                                <div class="row g-3 mb-3">
+                                    <div class="col-12 col-sm-6">
+                                        <label for="custEmail" class="form-label small fw-semibold">Email (Optional)</label>
+                                        <input type="email" class="form-control mb-input" id="custEmail" name="email" placeholder="you@example.com">
+                                    </div>
+                                    <div class="col-12 col-sm-6">
+                                        <label for="custService" class="form-label small fw-semibold">Service Needed *</label>
+                                        <select class="form-select mb-select" id="custService" name="service" required>
+                                            <option value="Renovations & Maintenance">Renovations &amp; Maintenance</option>
+                                            <option value="Woodworks & Carpentry">Woodworks &amp; Carpentry</option>
+                                            <option value="Shuttles & Rentals">Shuttles &amp; Rentals</option>
+                                            <option value="Painting & Decor">Painting &amp; Décor</option>
+                                            <option value="General Question">General Question</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <!-- Dynamic Shuttle Fields -->
+                                <div id="shuttleFields" class="p-3 rounded-3 mb-3 d-none" style="background: #0e1015; border: 1px solid var(--mb-gold-border);">
+                                    <div class="small fw-bold gold-text mb-2">Shuttle / Rental Trip Details</div>
+                                    <div class="row g-3">
+                                        <div class="col-12 col-sm-6">
+                                            <label for="shuttlePickup" class="form-label small">Pickup Location</label>
+                                            <input type="text" class="form-control mb-input" id="shuttlePickup" placeholder="e.g. Pretoria / OR Tambo">
+                                        </div>
+                                        <div class="col-12 col-sm-6">
+                                            <label for="shuttleDropoff" class="form-label small">Drop-off Location</label>
+                                            <input type="text" class="form-control mb-input" id="shuttleDropoff" placeholder="Destination">
+                                        </div>
+                                        <div class="col-6">
+                                            <label for="shuttleDate" class="form-label small">Date</label>
+                                            <input type="date" class="form-control mb-input" id="shuttleDate">
+                                        </div>
+                                        <div class="col-6">
+                                            <label for="shuttlePassengers" class="form-label small">Passengers</label>
+                                            <input type="number" min="1" class="form-control mb-input" id="shuttlePassengers" placeholder="e.g. 4">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="custLocation" class="form-label small fw-semibold">Area / Suburb</label>
+                                    <input type="text" class="form-control mb-input" id="custLocation" name="location" placeholder="e.g. Pretoria, Centurion, Midrand">
+                                </div>
+
+                                <div class="mb-4">
+                                    <label for="custMessage" class="form-label small fw-semibold">Project Details or Question *</label>
+                                    <textarea class="form-control mb-input" id="custMessage" name="message" rows="3" placeholder="Describe the work or question..." required></textarea>
+                                </div>
+
+                                <button type="submit" id="sendRequestBtn" class="btn btn-gold w-100">
+                                    <i class="bi bi-send me-2"></i>Send via Email &amp; WhatsApp
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Direct Contact Info -->
+                    <div class="col-12 col-lg-5 order-lg-1">
+                        <div class="gold-kicker mb-1">Direct Contact</div>
+                        <h2 class="h4 fw-bold text-uppercase mb-2">Reach Us Anytime</h2>
+                        <div class="gold-divider mb-3"></div>
+                        <p class="small mb-3" style="color: var(--mb-muted); line-height: 1.65;">
+                            Prefer to call or message directly? Tap any option below.
+                        </p>
+
+                        <div class="d-flex flex-column gap-2">
+                            <a href="https://wa.me/27764459919" target="_blank" rel="noopener" class="contact-pill">
+                                <span class="contact-icon"><i class="bi bi-whatsapp fs-5"></i></span>
+                                <div>
+                                    <div class="small" style="color: var(--mb-muted);">WhatsApp</div>
+                                    <div class="fw-bold">076 445 9919</div>
+                                </div>
+                            </a>
+
+                            <a href="tel:+27670535990" class="contact-pill">
+                                <span class="contact-icon"><i class="bi bi-telephone fs-5"></i></span>
+                                <div>
+                                    <div class="small" style="color: var(--mb-muted);">Calls</div>
+                                    <div class="fw-bold">067 053 5990</div>
+                                </div>
+                            </a>
+
+                            <a href="mailto:mbonibhilaprojects@gmail.com" class="contact-pill">
+                                <span class="contact-icon"><i class="bi bi-envelope fs-5"></i></span>
+                                <div class="min-w-0">
+                                    <div class="small" style="color: var(--mb-muted);">Email</div>
+                                    <div class="fw-bold text-break">mbonibhilaprojects@gmail.com</div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-top py-4 site-footer" style="border-color: var(--mb-gold-border) !important;">
+        <div class="container-lg px-3 d-flex flex-wrap justify-content-between align-items-center gap-2 small" style="color: var(--mb-muted);">
+            <span>&copy; 2026 <strong class="text-white">Mboni Bhila Projects (Pty) Ltd</strong>.</span>
+            <span>Driven by Purpose. Defined by Excellence.</span>
+        </div>
+    </footer>
+
+    <nav class="mobile-action-bar" aria-label="Quick contact">
+        <a class="call-action" href="tel:+27670535990"><i class="bi bi-telephone-fill"></i><span>Call</span></a>
+        <a class="whatsapp-action" href="https://wa.me/27764459919" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i><span>WhatsApp</span></a>
+        <a class="quote-action" href="#quote"><i class="bi bi-file-earmark-text"></i><span>Free Quote</span></a>
+    </nav>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+            crossorigin="anonymous"></script>
+
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>
